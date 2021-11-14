@@ -6,4 +6,5 @@
 ***
 **2. Partie administrative**
 * [Planning](https://github.com/c-fauconnier/Chatbot/wiki)
+* [Documentation](https://github.com/c-fauconnier/Chatbot/wiki/Documentation)
 ***
